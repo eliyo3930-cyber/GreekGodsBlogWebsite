@@ -374,3 +374,95 @@ h1, h2, h3, .brand, .subtitle, .tag, .main-nav a, .btn-primary, input {
     font-size: 0.9rem;
     color: var(--text-muted);
 }
+
+.comment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.comment-form input,
+.comment-form textarea {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 0.95rem;
+    padding: 0.7rem 1rem;
+    border: 1px solid var(--border-stone);
+    background-color: var(--bg-marble);
+    color: var(--text-ink);
+    border-radius: 3px;
+    width: 100%;
+}
+
+.comment-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.comment-form input:focus,
+.comment-form textarea:focus {
+    outline: none;
+    border-color: var(--accent-gold);
+}
+
+.comment-form .btn-primary {
+    border: none;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.comment-form .btn-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.comment-status {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    min-height: 1.2em;
+}
+
+.comment-status.error {
+    color: #a33a2b;
+}
+
+.honeypot {
+    position: absolute;
+    left: -9999px;
+}
+
+.comment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.comment-item {
+    border: 1px solid var(--border-stone);
+    border-left: 3px solid var(--accent-gold);
+    padding: 1rem 1.25rem;
+    background-color: var(--bg-marble);
+}
+
+.comment-head {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+}
+
+.comment-head small {
+    color: var(--text-muted);
+    margin-left: 0.5rem;
+}
+
+.comment-god {
+    color: var(--accent-gold);
+    font-weight: 600;
+}
+
+.comment-text {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 0.96rem;
+}

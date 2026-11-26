@@ -1,20 +1,3 @@
-const GITHUB_REPO = "eliyo3930-cyber/GreekGodsBlogWebsite";
-
-function loadUtterances() {
-    const container = document.getElementById("utterances-container");
-    if (!container) return;
-
-    const script = document.createElement("script");
-    script.src = "https://utteranc.es/client.js";
-    script.setAttribute("repo", GITHUB_REPO);
-    script.setAttribute("issue-term", "pathname");
-    script.setAttribute("theme", "github-light");
-    script.setAttribute("crossorigin", "anonymous");
-    script.async = true;
-
-    container.appendChild(script);
-}
-
 let allGods = [];
 
 async function fetchGreekGods() {
@@ -70,8 +53,10 @@ function renderGods(godsList) {
 function scrollToDiscuss(godName) {
     const commentBox = document.getElementById("pantheon-comments");
     const subText = commentBox ? commentBox.querySelector(".section-sub") : null;
+    const godInput = document.getElementById("commentGod");
+    if (godInput) godInput.value = godName;
     if (subText) {
-        subText.textContent = `Commenting on ${godName}: Mention "${godName}" in your note below so readers know which deity you are discussing.`;
+        subText.textContent = `Commenting on ${godName}. Write your note below.`;
     }
     if (commentBox) {
         commentBox.scrollIntoView({ behavior: "smooth" });
@@ -96,7 +81,6 @@ function setupSearch() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-    loadUtterances();
     fetchGreekGods();
     setupSearch();
 });

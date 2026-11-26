@@ -24,7 +24,7 @@
             <h1>Jay-m Villanueva</h1>
             <p class="academic-badge">2nd Year &mdash; Associate in Computer Technology (ACT)</p>
             <p class="about-text">
-                Welcome to Olympus Chronicles. This web project combines classical Greek mythology with modern web development, integrating live REST API data and GitHub-backed community discussions into a clean, readable editorial layout.
+                Welcome to Olympus Chronicles. This web project combines classical Greek mythology with modern web development, integrating live REST API data and an open community comment board into a clean, readable editorial layout.
             </p>
             <div class="meta-grid">
                 <div class="meta-item">
@@ -33,7 +33,7 @@
                 </div>
                 <div class="meta-item">
                     <strong>Comment System</strong>
-                    <span>GitHub Issues via Utterances</span>
+                    <span>Firebase Firestore (no login required)</span>
                 </div>
                 <div class="meta-item">
                     <strong>Hosting</strong>
@@ -45,7 +45,7 @@
         <section class="comment-section">
             <h2 class="section-heading">Visitor Guestbook</h2>
             <p class="section-sub">Leave feedback, suggest a myth to cover, or say hello.</p>
-            <div id="utterances-container"></div>
+            <div id="comments-root" data-page="guestbook"></div>
         </section>
     </main>
 
@@ -56,5 +56,6 @@
     </footer>
 
     <script src="script.js"></script>
+    <script type="module" src="comments.js"></script>
 </body>
 </html>
