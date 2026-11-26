@@ -4,13 +4,14 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "PASTE_HERE",
-  authDomain: "PASTE_HERE",
-  projectId: "PASTE_HERE",
-  storageBucket: "PASTE_HERE",
-  messagingSenderId: "PASTE_HERE",
-  appId: "PASTE_HERE"
-};
+    apiKey: "AIzaSyCNFkFAym17XIRMJGgSzs_Y-gUh5ADnDhM",
+    authDomain: "greekgods-e7744.firebaseapp.com",
+    projectId: "greekgods-e7744",
+    storageBucket: "greekgods-e7744.firebasestorage.app",
+    messagingSenderId: "685185275711",
+    appId: "1:685185275711:web:cdf10da48e10df0104658a",
+    measurementId: "G-ETX6R1ZN6N"
+  };
 
 const COOLDOWN_MS = 30000;
 
